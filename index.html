@@ -11,6 +11,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
     
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -43,48 +46,66 @@
     <main>
         <section id="hero" class="hero">
             <div class="hero-background">
-                <div class="hero-gradient"></div>
                 <div class="hero-image-bg">
-                    <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1200&h=800&fit=crop&crop=center" alt="Beautiful landscaped garden background" loading="eager" />
+                    <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1920&h=1080&fit=crop&crop=center" alt="Beautiful landscaped garden background" loading="eager" />
                 </div>
+                <div class="hero-overlay"></div>
             </div>
-            <div class="container">
-                <div class="hero-content">
-                    <div class="hero-text">
-                        <div class="hero-badge">
-                            <span class="badge-text">Premium Landscaping</span>
-                        </div>
-                        <h1 class="hero-title">
-                            Transform Your 
-                            <span class="title-accent">Outdoor Paradise</span>
-                            with Expert Design
-                        </h1>
-                        <p class="hero-description">We craft extraordinary landscapes that blend natural beauty with innovative design. From intimate garden retreats to expansive commercial spaces.</p>
-                        <div class="hero-ctas">
-                            <a href="#contact" class="btn btn-primary btn-glow">Start Your Journey</a>
-                            <a href="#projects" class="btn btn-hero-secondary">Explore Gallery</a>
-                        </div>
-                        <div class="hero-stats">
-                            <div class="stat-item">
-                                <span class="stat-number">500+</span>
-                                <span class="stat-label">Projects Completed</span>
+            
+            <div class="hero-content">
+                <div class="container">
+                    <div class="hero-layout">
+                        <div class="hero-text">
+                            <div class="hero-badge">
+                                <span class="badge-text">Premium Landscaping</span>
                             </div>
-                            <div class="stat-item">
-                                <span class="stat-number">15+</span>
-                                <span class="stat-label">Years Experience</span>
+                            <h1 class="hero-title">
+                                Transform Your 
+                                <span class="title-accent">Outdoor Paradise</span>
+                                with Expert Design
+                            </h1>
+                            <p class="hero-description">
+                                We craft extraordinary 
+                                landscapes that blend natural beauty with innovative design.
+                                 From intimate garden retreats to expansive commercial spaces.
+                            </p>
+                            <div class="hero-ctas">
+                                <a href="#contact" class="btn btn-primary btn-glow">Start Your Journey</a>
+                                <a href="#projects" class="btn btn-hero-secondary">Explore Gallery</a>
                             </div>
-                            <div class="stat-item">
-                                <span class="stat-number">100%</span>
-                                <span class="stat-label">Satisfaction Rate</span>
+                            <div class="hero-stats">
+                                <div class="stat-item">
+                                    <span class="stat-number">500+</span>
+                                    <span class="stat-label">Projects Completed</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">15+</span>
+                                    <span class="stat-label">Years Experience</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">100%</span>
+                                    <span class="stat-label">Satisfaction Rate</span>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="hero-visual">
-                        <div class="floating-card">
-                            <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=400&h=300&fit=crop&crop=center" alt="Modern garden design showcase" loading="eager" />
-                            <div class="card-content">
-                                <h3>Award-Winning Design</h3>
-                                <p>Recognized for excellence in sustainable landscaping</p>
+                        
+                        <div class="hero-visual">
+                            <div class="floating-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=500&h=400&fit=crop&crop=center" alt="Modern garden design showcase" loading="eager" />
+                                    <div class="card-overlay">
+                                        <span class="play-icon">▶</span>
+                                    </div>
+                                </div>
+                                <div class="card-content">
+                                    <div class="card-badge">Featured Project</div>
+                                    <h3>Award-Winning Design</h3>
+                                    <p>Recognized for excellence in sustainable landscaping and innovative garden solutions</p>
+                                    <div class="card-stats">
+                                        <span class="card-stat">🏆 Award Winner</span>
+                                        <span class="card-stat">🌱 Eco-Friendly</span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -174,25 +195,33 @@
                 </h2>
                 <ul class="benefits-grid">
                     <li class="benefit-card">
-                        <div class="benefit-icon">🌍</div>
+                        <div class="benefit-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
                         <h3>Sustainability First</h3>
                         <p>Eco-friendly practices and native plant selections that support local ecosystems while creating beautiful, responsible landscapes</p>
                         <div class="card-decoration"></div>
                     </li>
                     <li class="benefit-card">
-                        <div class="benefit-icon">✅</div>
+                        <div class="benefit-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
                         <h3>100% Guarantee</h3>
                         <p>Complete satisfaction guarantee on all projects with comprehensive warranties that give you peace of mind for years to come</p>
                         <div class="card-decoration"></div>
                     </li>
                     <li class="benefit-card">
-                        <div class="benefit-icon">⚡</div>
+                        <div class="benefit-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
                         <h3>Lightning Fast</h3>
                         <p>Rapid response times and efficient project completion without compromising on quality or attention to detail</p>
                         <div class="card-decoration"></div>
                     </li>
                     <li class="benefit-card">
-                        <div class="benefit-icon">👥</div>
+                        <div class="benefit-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
                         <h3>Expert Craftsmen</h3>
                         <p>Certified landscape professionals with decades of combined experience in creating award-winning outdoor spaces</p>
                         <div class="card-decoration"></div>
