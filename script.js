@@ -24,6 +24,12 @@ function initNavigation() {
     const navMenu = document.querySelector('.nav-menu');
     const navLinks = document.querySelectorAll('.nav-menu a');
 
+    // Check if mobile navigation elements exist
+    if (!navToggle || !navMenu) {
+        console.log('Mobile navigation elements not found');
+        return;
+    }
+
     // Sticky header with blur effect on scroll
     function handleScroll() {
         if (window.scrollY > 100) {
@@ -43,6 +49,8 @@ function initNavigation() {
         
         // Prevent body scroll when menu is open
         document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
+        
+        console.log('Mobile nav toggled:', navMenu.classList.contains('active'));
     }
 
     // Close mobile nav when clicking on a link
@@ -55,7 +63,15 @@ function initNavigation() {
 
     // Event listeners
     window.addEventListener('scroll', handleScroll);
-    navToggle.addEventListener('click', toggleMobileNav);
+    
+    // Only add click listener if navToggle exists and is visible
+    if (navToggle) {
+        navToggle.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            toggleMobileNav();
+        });
+    }
     
     navLinks.forEach(link => {
         link.addEventListener('click', closeMobileNav);
@@ -63,14 +79,14 @@ function initNavigation() {
 
     // Close mobile nav when clicking outside
     document.addEventListener('click', function(e) {
-        if (!navToggle.contains(e.target) && !navMenu.contains(e.target)) {
+        if (navToggle && navMenu && !navToggle.contains(e.target) && !navMenu.contains(e.target)) {
             closeMobileNav();
         }
     });
 
     // Handle escape key for mobile nav
     document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && navMenu.classList.contains('active')) {
+        if (e.key === 'Escape' && navMenu && navMenu.classList.contains('active')) {
             closeMobileNav();
         }
     });
